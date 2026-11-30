@@ -1,0 +1,13 @@
+node.utf8
+object collection
+{
+    string type game
+
+    string name "Mass Effect: Universe"
+
+    array string developers { "BioWare" }
+    array string publishers { "Electronic Arts" }
+	string releaseStatus    cancelled
+
+    string source "Games/Mass Effect Universe (Cancelled)"
+}
