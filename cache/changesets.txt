@@ -770,3 +770,11 @@ Added 1 publications, under <a href="tonic_trouble_1999.html">Tonic Trouble</a>
 Added game, <a href="conker_64.html">Conker 64</a>
 Added 1 publications, under <a href="werewolf_the_apocalypse_heart_of_gaia_cancelled.html">Werewolf The Apocalypse Heart Of Gaia</a>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://web.archive.org/web/19991013131807/http://pc.ign.com/previews/12068.html">Werewolf: The Apocalypse Preview</a> (via pc.ign.com)
+changeset 1796665301 7
+Added 1 <a href="oddworld_strangers_wrath_2005.html#artworks">artworks</a>, under <a href="oddworld_strangers_wrath_2005.html">Oddworld Stranger's Wrath</a>
+Added 3 <a href="oddworld_strangers_wrath_2005.html#screenshots">screenshots</a>, under <a href="oddworld_strangers_wrath_2005.html">Oddworld Stranger's Wrath</a>
+Added 1 <a href="oddworld_strangers_wrath_2005.html#videos">videos</a>, under <a href="oddworld_strangers_wrath_2005.html">Oddworld Stranger's Wrath</a>
+Added 5 <a href="oddworld_strangers_wrath_2005.html#others">others</a>, under <a href="oddworld_strangers_wrath_2005.html">Oddworld Stranger's Wrath</a>
+Added 1 <a href="portal_2_2012.html#distributions">distributions</a>, under <a href="portal_2_2012.html">Portal 2</a>
+Added 2 <a href="the_punisher_2005.html#screenshots">screenshots</a>, under <a href="the_punisher_2005.html">The Punisher</a>
+Added game, <a href="mass_effect_universe.html">Mass Effect: Universe</a>
