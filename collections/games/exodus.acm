@@ -1,0 +1,15 @@
+node.utf8
+object collection
+{
+    string name     Exodus
+    string type     game
+    string source   "Games/Exodus (2027)"
+
+    array string developers { "Archetype Entertainment" }
+    array string publishers { "Wizards of the Coast" }
+
+    array int16 releaseDate { 2027 4 7 }
+
+    string iconSmall    "https://shared.fastly.steamstatic.com/community_assets/images/apps/3230960/a7fc106b379c478df8da8f9de65f26706009c94a.ico"
+    string banner       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3230960/e66520f618fb33399b1e6a0641f24c5c935f85f3/library_hero.jpg"
+}
